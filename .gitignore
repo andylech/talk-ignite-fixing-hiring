@@ -1,3 +1,30 @@
+## Adapted from https://gist.github.com/octocat/9257657
+## "Some common .gitignore configurations"
+## =============================================================================
+
+# Packages #
+############
+# it's better to unpack these files and commit the raw source
+# git has its own built in compression methods
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# OS generated files #
+######################
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+## From https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
+## =============================================================================
+
 # Visual Studio Code
 .vscode/*
 !.vscode/settings.json
@@ -7,5 +34,14 @@
 !.vscode/*.code-snippets
 !*.code-workspace
 
-# Built Visual Studio Code Extensions
-*.vsix
+## My additions
+## =============================================================================
+
+# VS Code extensions #
+######################
+.groupedtimelineinclude
+
+# Unused code and data #
+########################
+\@Archive/
+\@ Archive/
