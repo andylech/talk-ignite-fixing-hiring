@@ -1,0 +1,98 @@
+/* @theme custom */
+
+/* Magic of step-through is "*" bullet points (w/ "list-style-type: none;") */
+
+@import 'uncover';
+
+@font-face {
+  font-family: Oswald_Bold;
+  src: url('../fonts/Google Fonts/Oswald/static/Oswald-Bold.ttf');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: Oswald_Regular;
+  src: url('../fonts/Google Fonts/Oswald/static/Oswald-Regular.ttf');
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: Oswald_SemiBold;
+  src: url('../fonts/Google Fonts/Oswald/static/Oswald-SemiBold.ttf');
+  font-weight: semibold;
+}
+
+a {
+  color: #174EA6;
+}
+
+a,
+div.details {
+  font-size: 38px;
+}
+
+div.attribution {
+  font-size: 18px;
+  padding-top: 1em;
+}
+
+div.columns-three {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  padding: 0;
+}
+
+div.columns-three-uneven {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+div.columns-two-uneven {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+div.details {
+  text-align: center;
+}
+
+h1 {
+  font-size: 72px;
+}
+
+h2 {
+  font-size: 60px;
+}
+
+h3 {
+  font-size: 48px;
+}
+
+h4 {
+  font-size: 36px;
+}
+
+h5 {
+  font-size: 24px;
+}
+
+h6 {
+  font-size: 20px;
+  font-weight: normal;
+}
+
+section {
+  font-family: Oswald_SemiBold;
+  font-weight: normal;
+}
+
+table {
+  font-family: Oswald_Regular;
+  font-size: 24px;
+  line-height: 1.5em;
+}

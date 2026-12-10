@@ -1,0 +1,11 @@
+{
+  "markdown.marp.themes": ["./themes/custom.css"],
+  "markdown.marp.html": "default",
+  "markdown.marp.exportType": "html",
+  "cSpell.words": [
+    "IMDB",
+    "marp",
+    "orlandocodecamp",
+    "sessionize"
+  ]
+}
