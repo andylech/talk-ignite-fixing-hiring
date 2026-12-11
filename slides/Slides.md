@@ -22,12 +22,12 @@ img[alt~="align-bottom-left"] {
 
 </style>
 
-<!-- Still Background (Development) -->
-![bg](../images/Community/IMDB/IMDB-Remedial-Chaos-Theory-Troy-Group.jpg)
-![width:1000 align-bottom-left](../images/Copilot/Title-text-Stretch-Impact-font-Royal-Blue-174EA6-20Pct-Transparency-Cropped.png)
+<!-- Still Background (PDF) -->
+<!-- ![bg](../images/Community/IMDB/IMDB-Remedial-Chaos-Theory-Troy-Group.jpg) -->
+<!-- ![width:1000 align-bottom-left](../images/Copilot/Title-text-Stretch-Impact-font-Royal-Blue-174EA6-20Pct-Transparency-Cropped.png) -->
 
-<!-- Looping Background (Presentation) -->
-<!-- ![bg](../images/Composite/Giphy-Comedy-Fire-with-Title-Text.gif) -->
+<!-- Looping Background (HTML or PowerPoint) -->
+![bg](../images/Composite/Giphy-Comedy-Fire-with-Title-Text.gif)
 
 ---
 

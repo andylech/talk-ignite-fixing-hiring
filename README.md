@@ -8,10 +8,10 @@ Presented at Orlando Devs event ["Ignite the Holidays 2026"](https://ignitetheho
 
 [Linkedin post](https://lnkd.in/p/eBxdry2i)
 
-Title page:
+[Media sources](./images/Sources.md)
 
-![Talk Title Page](./.github/images/Giphy-Comedy-Fire-with-Title-Text.gif)
+![Title Page](./.github/images/Giphy-Comedy-Fire-with-Title-Text.gif)
 
-Media sources:
+![Reasoning for the Darkest Timeline](./.github/images//Pruning-the-Darkest-Timeline-of-Hiring-Reasoning.png)
 
-[Media source README](./images/Sources.md)
+![Major Mistakes of Digital Hiring](./.github/images/Pruning-the-Darkest-Timeline-of-Hiring-Major-Mistakes.png)
